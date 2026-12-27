@@ -38,3 +38,16 @@
 ## چه چیزی منتظر سعید است
 
 دیدن پیش‌نمایش نهایی (`github-design-blueprint-final-fa.html`) و گفتن «انجام بده» برای قدم‌های ۱ تا ۳ و ۵؛ آپلود آواتار (قدم ۴) دستی است.
+
+## رکورد انتشار — ۲۰۲۶-۱۲-۲۷
+
+سعید تأیید کرد: «انجام بده، منتشر کن».
+
+- ریپوی عمومی `saeead/saeead` ساخته شد (قبل از آن 404 بود).
+- کامیت بذر README: `6d3e261eda528377934f79d698f1f13428bd8920` (ریپوی خالی با Git Data API کار نمی‌کند؛ اول README با Contents API ساخته شد).
+- کامیت اصلی پکیج: `13b01a911f9c727dd7d7216a91cb0ccd0d2bb0fd` — ۱۱ فایل: README، شش شیت SVG، `assets/avatar.png`، همین سند و `tools/` (اسکرین‌شات‌ها پوش نشدند).
+- راستی‌آزمایی زنده: هر شش SVG از raw با 200 و `image/svg+xml`؛ HTML پروفایل `github.com/saeead` شیت‌ها و متن README را نشان می‌دهد؛ هر چهار لینک (saead.ir، x.com/Saeiid، t.me/asaead، instagram.com/DT.Saead) پاسخ دادند.
+- **انجام نشد با PAT (403 — توکن fine-grained اجازه‌ی ویرایش پروفایل حساب را ندارد):** نام، بایو، وب‌سایت، ایکس و حساب‌های اجتماعی. این‌ها قدم دستی تنظیمات پروفایل‌اند: Name=`Saeid Bagherian`، Bio از بریف، Website=`https://saead.ir`، ایکس `@Saeiid`، تلگرام `https://t.me/asaead`، اینستاگرام `@DT.Saead`.
+- **آواتار:** دستی از تنظیمات پروفایل با `assets/avatar.png`.
+- **پین‌ها:** API عمومی برای پین پروفایل وجود ندارد (در اسکیمای GraphQL موتشن پین ریپو نیست؛ pinnedItems فعلی خالی است و فورک‌های دیده‌شده «Popular repositories» خودکارند). دستی پین شود: `rtl-smart`، `Agent.md-Generator`، `TraderAssistant-Releases`، `telegram-shop-bot`، `Harness-Engineering-` و در صورت امکان خود `saeead`.
+- بازگشت: حذف README یا ریپوی `saeead/saeead`.
