@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 960" width="840" height="960" role="img" aria-labelledby="t d">
+<title id="t">General notes, revision table and title block</title><desc id="d">Build principles, drawing revision history, contact references and maker mark.</desc>
+<style>
+ text{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;fill:#123a5f}
+ .dim{fill:#4d7396} .sig{fill:#c1440e}
+ .sans{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+ @media (prefers-reduced-motion: reduce){ .anim{display:none} }
+</style>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#f6f1e3"/><stop offset="1" stop-color="#efe7d3"/>
+ </linearGradient>
+ <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+  <path d="M22 0H0V22" fill="none" stroke="rgba(18,58,95,0.12)" stroke-width="1"/>
+ </pattern>
+ <pattern id="grid2" width="110" height="110" patternUnits="userSpaceOnUse">
+  <path d="M110 0H0V110" fill="none" stroke="rgba(18,58,95,0.12)" stroke-width="1.4"/>
+ </pattern>
+</defs>
+<rect width="840" height="960" fill="url(#bg)"/>
+<rect width="840" height="960" fill="url(#grid)"/>
+<rect width="840" height="960" fill="url(#grid2)"/>
+<rect x="14" y="14" width="812" height="932" fill="none" stroke="#7d9dbd" stroke-width="1.6"/>
+<rect x="20" y="20" width="800" height="920" fill="none" stroke="#7d9dbd" stroke-width="0.6" opacity="0.55"/>
+<g stroke="#4d7396" stroke-width="1.6" fill="none">
+ <path d="M4 26V4h22"/><path d="M814 4h22v22"/><path d="M836 934v22h-22"/><path d="M26 956H4v-22"/>
+</g>
+<text x="44" y="52" font-size="14" letter-spacing="1.5" class="dim">DWG NO. <tspan fill="#123a5f" font-weight="700">SB-GH-01</tspan></text>
+<text x="430" y="52" font-size="13" letter-spacing="1.5" text-anchor="middle" class="dim">GENERAL NOTES</text>
+<text x="796" y="52" font-size="13" letter-spacing="1.5" text-anchor="end" class="dim">REV D · SHEET 03 / 03</text>
+<line x1="36" y1="66" x2="804" y2="66" stroke="#7d9dbd"/>
+<text x="48" y="112" font-size="15" letter-spacing="4" class="dim">GENERAL NOTES — HOW THIS BUILDER WORKS</text>
+
+<text x="48" y="150" font-size="17" font-weight="700" class="sig">01</text>
+<text x="92" y="150" font-size="20" font-weight="800" class="sans">Proof before claims</text>
+<text x="92" y="184" font-size="16.5" class="dim">Live products, demos and honest</text><text x="92" y="208" font-size="16.5" class="dim">status labels. Nothing here is</text><text x="92" y="232" font-size="16.5" class="dim">decorative data.</text>
+<text x="440" y="150" font-size="17" font-weight="700" class="sig">02</text>
+<text x="484" y="150" font-size="20" font-weight="800" class="sans">Security from day one</text>
+<text x="484" y="184" font-size="16.5" class="dim">Privacy and data ownership are</text><text x="484" y="208" font-size="16.5" class="dim">product features, not</text><text x="484" y="232" font-size="16.5" class="dim">afterthoughts.</text>
+<text x="48" y="278" font-size="17" font-weight="700" class="sig">03</text>
+<text x="92" y="278" font-size="20" font-weight="800" class="sans">End to end</text>
+<text x="92" y="312" font-size="16.5" class="dim">Research, design, build, test,</text><text x="92" y="336" font-size="16.5" class="dim">ship, maintain — one builder,</text><text x="92" y="360" font-size="16.5" class="dim">five disciplines.</text>
+<text x="440" y="278" font-size="17" font-weight="700" class="sig">04</text>
+<text x="484" y="278" font-size="20" font-weight="800" class="sans">AI with a harness</text>
+<text x="484" y="312" font-size="16.5" class="dim">Agents inside gates, tests and</text><text x="484" y="336" font-size="16.5" class="dim">documentation. Harness</text><text x="484" y="360" font-size="16.5" class="dim">engineering, not prompt luck.</text>
+<text x="48" y="406" font-size="17" font-weight="700" class="sig">05</text>
+<text x="92" y="406" font-size="20" font-weight="800" class="sans">Product engineering</text>
+<text x="92" y="440" font-size="16.5" class="dim">Education platforms, commerce</text><text x="92" y="464" font-size="16.5" class="dim">systems, trading tools and</text><text x="92" y="488" font-size="16.5" class="dim">AI-powered experiences.</text>
+<text x="440" y="406" font-size="17" font-weight="700" class="sig">06</text>
+<text x="484" y="406" font-size="20" font-weight="800" class="sans">Full-stack architecture</text>
+<text x="484" y="440" font-size="16.5" class="dim">TypeScript, Laravel, React,</text><text x="484" y="464" font-size="16.5" class="dim">Tauri, Telegram platforms —</text><text x="484" y="488" font-size="16.5" class="dim">chosen per problem.</text>
+<text x="48" y="552" font-size="15" letter-spacing="4" class="dim">REVISION TABLE</text>
+<text x="64" y="574" font-size="12.5" letter-spacing="2" class="dim">REV</text>
+<text x="130" y="574" font-size="12.5" letter-spacing="2" class="dim">DESCRIPTION</text>
+<text x="776" y="574" font-size="12.5" letter-spacing="2" text-anchor="end" class="dim">BY</text>
+
+<line x1="48" y1="574" x2="792" y2="574" stroke="#7d9dbd" opacity="0.7"/>
+<text x="64" y="596" font-size="16" font-weight="700">A</text>
+<text x="130" y="596" font-size="16">Intake — goal, title, showcase and red lines locked</text>
+<text x="776" y="596" font-size="16" text-anchor="end">S.B.</text>
+<line x1="48" y1="608" x2="792" y2="608" stroke="#7d9dbd" opacity="0.7"/>
+<text x="64" y="630" font-size="16" font-weight="700">B</text>
+<text x="130" y="630" font-size="16">Three template concepts — rejected: vibe-coding feel</text>
+<text x="776" y="630" font-size="16" text-anchor="end">S.B.</text>
+<line x1="48" y1="642" x2="792" y2="642" stroke="#7d9dbd" opacity="0.7"/>
+<text x="64" y="664" font-size="16" font-weight="700">C</text>
+<text x="130" y="664" font-size="16">Special directions — blueprint sheet chosen</text>
+<text x="776" y="664" font-size="16" text-anchor="end">S.B.</text>
+<line x1="48" y1="676" x2="792" y2="676" stroke="#7d9dbd" opacity="0.7"/>
+<text x="64" y="698" font-size="16" font-weight="700">D</text>
+<text x="130" y="698" font-size="16">Living Blueprint package — sheets, README, setup plan</text>
+<text x="776" y="698" font-size="16" text-anchor="end">S.B.</text>
+<line x1="48" y1="722" x2="792" y2="722" stroke="#7d9dbd"/>
+<rect x="48" y="736" width="196" height="52" fill="none" stroke="#7d9dbd"/>
+<text x="60" y="756" font-size="11.5" letter-spacing="1.5" class="dim">DRAWN BY</text>
+<text x="60" y="778" font-size="16.5" font-weight="700">Saeid Bagherian</text>
+<rect x="244" y="736" width="412" height="52" fill="none" stroke="#7d9dbd"/>
+<text x="256" y="756" font-size="11.5" letter-spacing="1.5" class="dim">TITLE</text>
+<text x="256" y="778" font-size="16.5" font-weight="700">Product Builder &amp; AI Engineer</text>
+<rect x="656" y="736" width="136" height="52" fill="none" stroke="#7d9dbd"/>
+<text x="724" y="756" font-size="11.5" letter-spacing="1.5" text-anchor="middle" class="dim">MAKER'S MARK</text>
+<path d="M28.47,25.06c1.09.67,4,.58,3.84-1.75S30.16,20.13,28.89,21C26.89,22.31,27.39,24.39,28.47,25.06ZM39.89,26.56c2.33.42,5.42-1.33,5.33-4.17S43.3,18,41,18.23c-2.83.33-4.75,2.41-4.41,4.33S37.56,26.14,39.89,26.56ZM50.56,31.73c-.25.08-9.5,3.91-14.34,4.58s-10.58-.92-14.5-2.92-7.91-7.58-7.91-7.58a25.91,25.91,0,0,1,2.25-1.33c.58-.25-.44-1.71-1-1.5-2.25.83-5.42,3-5.92,3.91S9.64,28,10.22,28s1.17-.84,1.5-1,2.42,3.08,5.92,8.5,4.75,7.25,8.33,9.33,7.84.67,12.42-2.17,12.67-9.16,13.25-9.5S50.81,31.64,50.56,31.73ZM51.85,27.48c-.44.12-1,1-.88,1.31a17.77,17.77,0,0,0,2.88,2.87c.37.13.81-.5,1.12-1S52.21,27.37,51.85,27.48Z" transform="translate(692 752) scale(1.05)" fill="#123a5f"/>
+
+<rect x="48" y="788" width="186" height="76" fill="none" stroke="#7d9dbd"/>
+<text x="60" y="814" font-size="11.5" letter-spacing="1" class="dim">REF-01 — WEBSITE</text>
+<text x="60" y="844" font-size="17" font-weight="700">saead.ir</text>
+<rect x="234" y="788" width="186" height="76" fill="none" stroke="#7d9dbd"/>
+<text x="246" y="814" font-size="11.5" letter-spacing="1" class="dim">REF-02 — X</text>
+<text x="246" y="844" font-size="17" font-weight="700">@Saeiid</text>
+<rect x="420" y="788" width="186" height="76" fill="none" stroke="#7d9dbd"/>
+<text x="432" y="814" font-size="11.5" letter-spacing="1" class="dim">REF-03 — TELEGRAM</text>
+<text x="432" y="844" font-size="17" font-weight="700">@asaead</text>
+<rect x="606" y="788" width="186" height="76" fill="none" stroke="#7d9dbd"/>
+<text x="618" y="814" font-size="11.5" letter-spacing="1" class="dim">REF-04 — INSTAGRAM</text>
+<text x="618" y="844" font-size="17" font-weight="700">@DT.Saead</text>
+<text x="44" y="920" font-size="13" letter-spacing="2" class="dim">END OF DRAWING — SB-GH-01 REV D</text>
+<text x="796" y="920" font-size="13" letter-spacing="2" text-anchor="end" class="dim">سعید باقریان</text>
+</svg>
